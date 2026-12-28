@@ -19,7 +19,7 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Data Analytics and 
 
 **Programming Languages**
 
-Python · Java · SQL
+Python · Java · SQL · C
 
 **Libraries & Frameworks**
 
